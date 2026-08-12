@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 import plotly.express as px
-
+pip install streamlit pandas plotly
 st.set_page_config(page_title="Fantasy Baseball Trade Engine", layout="wide")
 st.title("⚾ Multi-Trade Evaluation Dashboard")
 
