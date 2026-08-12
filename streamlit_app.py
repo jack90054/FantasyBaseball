@@ -1,5 +1,6 @@
 import streamlit as st
-pip install streamlit pandas plotly
+pip
+install streamlit pandas plotly
 streamlit run app.py
 st.title("🎈 My new app")
 st.write(
